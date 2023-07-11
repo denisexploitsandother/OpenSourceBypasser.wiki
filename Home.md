@@ -1,1 +1,1 @@
-Welcome to the OpenSourceBypasser wiki!
+Welcome to the OpenSourceBypasser Documentation!
